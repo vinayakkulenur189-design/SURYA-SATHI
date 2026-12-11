@@ -11,7 +11,7 @@ from db import (
     get_enquiries,
     update_enquiry_status,
 )
-from app_pages.farmer_zone import render as render_farmer_zone
+from farmer_zone import render as render_farmer_zone
 # -------------------- APP CONFIGURATION --------------------
 st.set_page_config(
     page_title="Surya Saathi",
